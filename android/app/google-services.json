@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "194592699789",
+    "project_id": "ecommerc-app-86358",
+    "storage_bucket": "ecommerc-app-86358.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:194592699789:android:238ca417a0bb6170f839c4",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "194592699789-nv51ls2unv18hhjmai5osjo25osi4dul.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ecommerce_app",
+            "certificate_hash": "aa4c34ab8d89d765b92c1e6abcd06a7e78c479da"
+          }
+        },
+        {
+          "client_id": "194592699789-k74od9h72kto6rt1fh4s139d9l5lemk2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIwr7AnHbUVgXjyO-ewTvmqUug38iOJ8g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "194592699789-k74od9h72kto6rt1fh4s139d9l5lemk2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "194592699789-rvs60psdh1p9m820iurbs2570tefqmps.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ecommerceApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
